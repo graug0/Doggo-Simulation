@@ -1,0 +1,14 @@
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\bin\Debug\net10.0\Le Doggo Sim but in VS.exe
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\bin\Debug\net10.0\Le Doggo Sim but in VS.deps.json
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\bin\Debug\net10.0\Le Doggo Sim but in VS.runtimeconfig.json
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\bin\Debug\net10.0\Le Doggo Sim but in VS.dll
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\bin\Debug\net10.0\Le Doggo Sim but in VS.pdb
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\Le Doggo Sim but in VS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\Le Doggo Sim but in VS.AssemblyInfoInputs.cache
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\Le Doggo Sim but in VS.AssemblyInfo.cs
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\Le Doggo Sim but in VS.csproj.CoreCompileInputs.cache
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\Le Doggo Sim but in VS.dll
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\refint\Le Doggo Sim but in VS.dll
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\Le Doggo Sim but in VS.pdb
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\Le Doggo Sim but in VS.genruntimeconfig.cache
+C:\Users\skibidi toilet\source\repos\Le Doggo Sim but in VS\Le Doggo Sim but in VS\obj\Debug\net10.0\ref\Le Doggo Sim but in VS.dll
